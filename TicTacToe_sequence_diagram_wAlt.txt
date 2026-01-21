@@ -1,0 +1,36 @@
+title TicTacToe – Endgame Sequence
+
+Main->TicTacToe: play()
+TicTacToe->Player: move(board)
+Player->Board: print()
+Player->Board: isValidPosition()
+Player->Board: placeTheMove(marker, pos)
+
+TicTacToe->Player: move(board)
+Player->Board: print()
+Player->Board: isValidPosition()
+Player->Board: placeTheMove(marker, pos)
+
+TicTacToe->Board: checkWin(marker)
+alt Winner exists
+    TicTacToe->TicTacToe: handleWinner(winner)
+    TicTacToe->Main: playAgain()
+    alt Play again
+        TicTacToe->TicTacToe: getBoardSize()
+        TicTacToe->TicTacToe: board = new Board()
+    else Exit
+        TicTacToe->TicTacToe: gameOver()
+    end
+else No winner
+    TicTacToe->Board: isFull()
+    alt Board is full (tie)
+        TicTacToe->Main: playAgain()
+        alt Play again
+            TicTacToe->TicTacToe: getBoardSize()
+            TicTacToe->TicTacToe: board = new Board()
+        else Exit
+            TicTacToe->TicTacToe: gameOver()
+        end
+    else Continue playing
+    end
+end

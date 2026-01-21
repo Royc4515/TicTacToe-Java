@@ -1,0 +1,26 @@
+title TicTacToe – Endgame Sequence (Strict UML)
+
+Main->TicTacToe: play()
+
+TicTacToe->Player: move(board)
+Player->Board: print()
+Player->Board: isValidPosition()
+Player->Board: placeTheMove(marker, pos)
+
+TicTacToe->Player: move(board)
+Player->Board: print()
+Player->Board: isValidPosition()
+Player->Board: placeTheMove(marker, pos)
+
+TicTacToe->Board: checkWin(marker)
+TicTacToe->TicTacToe: handleWinner(winner)
+TicTacToe->TicTacToe: playAgain()
+TicTacToe->TicTacToe: getBoardSize()
+TicTacToe->TicTacToe: board = new Board()
+TicTacToe->TicTacToe: gameOver()
+
+TicTacToe->Board: isFull()
+TicTacToe->TicTacToe: playAgain()
+TicTacToe->TicTacToe: getBoardSize()
+TicTacToe->TicTacToe: board = new Board()
+TicTacToe->TicTacToe: gameOver()
