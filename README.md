@@ -52,6 +52,20 @@ Follow the on-screen prompts to play the game.
 - `build.xml`: Ant build configuration.
 - `lib`: Dependencies.
 
+## Technical Highlights
+This project demonstrates proficiency in:
+- **Object-Oriented Programming (OOP)**: 
+  - utilized **Inheritance** and **Polymorphism** to support both Human and Auto players (`Player` vs `AutoPlayer`) seamlessly.
+  - **Encapsulation** ensures strict control over game state and board integrity.
+- **Clean Code & Architecture**:
+  - Follows **Single Responsibility Principle (SRP)**: `Board` manages grid logic, `Player` handles interactions, and `TicTacToe` controls the game flow.
+  - Written with **Readability** in mind, using descriptive naming conventions and modular methods.
+- **Algorithmic Logic**:
+  - Implemented a scalable `checkWin` algorithm that works for ANY board size (N x N), checking rows, cols, and diagonals dynamically effectively O(N^2).
+- **Robust Error Handling**:
+  - Validates all user inputs to prevent crashes (e.g., non-integer inputs, out-of-bounds moves).
+
+
 ## Author
 Roy Carmelli
-ID: 323834515
+ID: not gonna give it to you ;)
